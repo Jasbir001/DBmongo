@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Update Student record</h1>
+    <form action="/updatestudent" method="post" align="center">
+        Name: 
+        <input type="text" name="name" required><br><br>
+        Roll
+        <input type="number" name="roll" required><br><br>
+        <select name="branch" reuqired>
+            <option value="" disabled selected>Select Branch</option>
+            <option value="CSC">Computer Science</option>
+            <option value="m_eng">Mechincal Engg.</option>
+            <option value="civil_eng">Civil Engg.</option>
+            <option value="ele_eng">Electrical Engg.</option>
+        </select><br><br>
+        <input type="submit" value="Update Student">
+    </form>
+    <% if(locals.mesg)
+    {%>
+        <h3 align="center"><%= mesg %></h3>
+    <%}
+    %>
+</body>
+</html>

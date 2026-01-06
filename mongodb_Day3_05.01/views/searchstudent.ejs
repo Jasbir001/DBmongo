@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Student</title>
+</head>
+<body>
+    <h1 align="center">Search Student</h1>
+    <form action="/searchstudent"method="post" align="center">
+        Enter Student Roll <input type="number" name="roll" required><br><br>
+        <button>Find Student</button>
+    </form>
+    <% if(locals.record)
+    { %>
+        <h2 align="center" style="color:green">Student Record Form</h2>  
+        <table border="1" align="center" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Student Roll</th>
+                    <th>Student Branch</th>
+                </tr>
+            </thead>
+            <tbody>
+                        <tr>
+                            <td><%= record.name %></td>
+                            <td><%= record.roll %></td>
+                            <td><%= record.branch %></td>
+                        </tr>
+
+            </tbody>
+        </table>  
+    <% }
+    %>
+    <% if(locals.norecord)
+    {%>
+        <h2 align="center" style="color:red"><%= norecord %> Record Not Found</h2>
+    <%}
+    %>
+
+
+    <% if(locals.mesg)
+    {%>
+        <h2 align="center" style="color:red"><%=mesg %></h2>
+    <%}
+    %>
+    
+</body>
+</html>

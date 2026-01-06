@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display student</title>
+</head>
+<body>
+    <h1 align="center">Student Recod List's</h1>
+    <table border="1"align="center" cellpadding="5">
+        <thead>
+        <tr bgcolor="wheat">
+            <th>Student Name</th>
+            <th>Student Roll</th>
+            <th>Student Branch</th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <% for(let i=0;i<record.length;i++)
+                {%>
+                        <tr>
+                            <td><%= record[i].name %></td>
+                            <td><%= record[i].roll %></td>
+                            <td><%= record[i].branch %></td>
+                        </tr>
+                <%}
+                %>
+            </tr>
+        </tbody>
+    </table>
+    <% if(locals.mesg)
+    {%>
+        <h3 align="center"><%= mesg %></h3>
+    <%}
+    %>
+  
+</body>
+</html>

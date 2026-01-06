@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Delete Student</h1>
+    <form action="/deletestudent" method="post" align="center">
+        Roll No.
+        <input type="number" name="roll" required><br><br>
+        <input type="submit" value="Delete Student">
+    </form>
+    <br><br>
+      <center>
+        <% if(locals.mesg)
+            { %>
+                <h4><%= mesg %></h4>
+            <% }
+        %>
+    </center>
+</body>
+</html>
